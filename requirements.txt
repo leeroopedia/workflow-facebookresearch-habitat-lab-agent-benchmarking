@@ -1,0 +1,11 @@
+habitat-sim>=0.3.0
+habitat-lab>=0.3.0
+numpy>=1.21.0
+torch>=1.12.0
+tqdm>=4.60.0
+opencv-python>=4.5.0
+imageio>=2.9.0
+imageio-ffmpeg>=0.4.5
+omegaconf>=2.1.0
+hydra-core>=1.1.0
+pyyaml>=5.4.0

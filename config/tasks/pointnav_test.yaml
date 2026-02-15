@@ -1,0 +1,12 @@
+# PointNav evaluation on the Habitat test scenes.
+#
+# This is the simplest benchmark configuration. It evaluates an agent on
+# the PointNav task using the small test scene dataset bundled with
+# habitat-sim (downloaded via `habitat-sim --headless --download-test-scenes`).
+#
+# Usage:
+#   python scripts/run_benchmark.py --config config/tasks/pointnav_test.yaml
+
+# @package _global_
+defaults:
+  - /benchmark/nav/pointnav/pointnav_habitat_test

@@ -1,0 +1,15 @@
+# PointNav evaluation on the Gibson dataset (val split).
+#
+# Requires the Gibson scene dataset to be downloaded and available under
+# the `data/` directory. This is a more realistic evaluation than the
+# test scenes and is commonly used for benchmarking published results.
+#
+# Prerequisites:
+#   python -m habitat_sim.utils.datasets_download --uids gibson --data-path data/
+#
+# Usage:
+#   python scripts/run_benchmark.py --config config/tasks/pointnav_gibson.yaml
+
+# @package _global_
+defaults:
+  - /benchmark/nav/pointnav/pointnav_gibson

@@ -1,0 +1,32 @@
+# Configuration for comparing multiple baseline agents.
+#
+# This file is read by `scripts/compare_agents.py` to define which
+# agents to evaluate and the evaluation parameters.
+#
+# Usage:
+#   python scripts/compare_agents.py --experiment-config config/experiments/compare_baselines.yaml
+
+task_config: "benchmark/nav/pointnav/pointnav_habitat_test.yaml"
+
+num_episodes: 10
+
+agents:
+  - name: "random"
+    type: "random"
+    params:
+      success_distance: 0.2
+      goal_sensor_uuid: "pointgoal_with_gps_compass"
+
+  - name: "forward_only"
+    type: "forward_only"
+    params:
+      success_distance: 0.2
+      goal_sensor_uuid: "pointgoal_with_gps_compass"
+
+  - name: "goal_follower"
+    type: "goal_follower"
+    params:
+      success_distance: 0.2
+      goal_sensor_uuid: "pointgoal_with_gps_compass"
+
+output_dir: "results"
